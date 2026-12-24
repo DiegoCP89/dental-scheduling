@@ -52,7 +52,7 @@ businesses, such as law firms and medical offices.
 | ---------------- | ------------------------------- |
 | API              | FastAPI (Python)                |
 | Database         | PostgreSQL, SQLAlchemy, Alembic |
-| WhatsApp gateway | Evolution API                   |
+| WhatsApp gateway | WhatsApp Cloud API (Meta)       |
 | Conversation     | LLM with function calling       |
 | Notifications    | Email (dentist alerts)          |
 | CI/CD            | GitHub Actions                  |
