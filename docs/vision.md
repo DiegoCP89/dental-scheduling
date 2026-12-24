@@ -52,5 +52,4 @@ dentist's working days and hours.
 
 - How is the dentist notified and how does the dentist approve
   a payment proof?
-- Which WhatsApp connection will be used (see ADR-002)?
 - Which extra verification, if any, is needed to cancel or reschedule?
