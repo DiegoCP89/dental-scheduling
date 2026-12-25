@@ -33,6 +33,22 @@ A time slot is in one of three states:
   says that it is temporarily held, shows the remaining time and offers other
   slots. It never reveals who holds it.
 
+## Cancellation and rescheduling
+
+- **BR10:** A patient can cancel or reschedule only their own appointments,
+  identified by the WhatsApp number used to book.
+- **BR11:** Before canceling or rescheduling, the system shows the
+  appointment details and asks for confirmation.
+- **BR12:** The system records every cancellation and rescheduling with date
+  and time, and notifies the clinic.
+- **BR13:** The recommended minimum notice is 48 hours. Each clinic can change
+  it or set no minimum.
+- **BR14:** The system never refuses a cancellation or rescheduling because of
+  short notice. It accepts the request, marks it as late and highlights it in
+  the notification to the clinic.
+- **BR15:** Canceling makes the slot available immediately. When rescheduling,
+  the original slot is released only after the new one is confirmed.
+
 ## Clinic
 
 - **BR06:** The clinic chooses whether to keep its current WhatsApp number or
