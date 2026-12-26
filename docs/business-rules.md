@@ -9,7 +9,11 @@ A time slot is in one of three states:
 
 - **Available:** not held and not booked.
 - **Held:** reserved for one conversation for a limited time.
-- **Booked:** has a confirmed appointment.
+- **Booked:** has an appointment, either confirmed or, for an urgent request,
+pending verification.
+
+**Authorized person:** the dentist or anyone acting on their behalf, such as a
+receptionist, a manager or someone from finance.
 
 ## Scheduling
 
@@ -77,6 +81,54 @@ A time slot is in one of three states:
 - **BR22:** The registration does not ask about health conditions.
   Accessibility needs are treated as sensitive data, visible only to clinic
   staff who need them.
+
+## Conversation
+
+- **BR25:** After 30 minutes without a reply, the system asks whether the
+  contact wants to continue. After 2 hours without a reply, counted from the
+  contact's last message, it closes the conversation. If there is no
+  appointment, it marks the contact as "not completed" and notifies the
+  clinic. Each clinic can change both times.
+- **BR26:** A contact who returns later starts a new conversation. The system
+  does not ask them to accept the privacy notice again if the notice has not
+  changed and their data is still stored.
+
+## Privacy
+
+- **BR27:** Before collecting the name, the system sends a short privacy
+  notice with a link to the full version and asks for acceptance.
+- **BR28:** The system records the date, time and version of the privacy notice
+  accepted. The notice says that the clinic may contact the person later.
+- **BR23:** Contact data from a conversation that ends without an appointment
+  is kept for 30 days by default. Each clinic can set a shorter or longer
+  period. The privacy notice states the period in use.
+- **BR24:** When the period ends, the system deletes the name and phone number
+  and keeps only anonymous data for metrics. This does not apply to people who
+  are already patients of the clinic.
+
+## Urgent appointments
+
+- **BR29:** The contact states that the appointment is urgent. The system does
+  not assess severity or give medical advice.
+- **BR30:** Each clinic decides whether to charge an urgent fee. If it does, the
+  system states the amount and asks for proof of payment within the slot hold
+  time (BR03). If it does not, the normal booking flow applies.
+- **BR31:** Once the proof is sent, the slot becomes booked and the appointment
+  is marked as "pending verification". The system tells the patient that the
+  clinic will verify the payment. It never cancels the appointment
+  automatically.
+- **BR32:** The clinic is notified in its panel and by a short message to a
+  WhatsApp number it chooses. The message contains no payment data. An
+  authorized person signs in to the panel, checks the proof and approves or
+  rejects the request. The system records who decided and when.
+- **BR33:** If there is no decision within 1 hour, the panel shows a reminder
+  that the verification is still pending. The reminder does not change the
+  appointment. Each clinic can change this time.
+- **BR34:** If there is a problem with the payment, an authorized person
+  contacts the patient before deciding. The slot stays booked until then.
+- **BR35:** Approving the request confirms the appointment, and the system
+  notifies the patient. Rejecting it is final, cancels the appointment and
+  makes the slot available.
 
 ## Clinic
 
