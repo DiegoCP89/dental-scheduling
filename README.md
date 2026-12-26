@@ -19,7 +19,7 @@ Patients talk to an assistant on WhatsApp, available around the clock:
 
 - Book, reschedule, or cancel an appointment
 - Confirm an existing appointment
-- Request an urgent appointment (requires upfront payment proof)
+- Request an urgent appointment (the clinic may require upfront payment proof)
 - Start with just a name in the chat and complete the registration later through a secure link
 
 The assistant respects each dentist's working days and hours and is
@@ -37,7 +37,7 @@ businesses, such as law firms and medical offices.
 - [x] Project scope and repository setup
 - [x] Vision document
 - [ ] Use cases (UC-01 done)
-- [ ] Business rules
+- [x] Business rules
 - [ ] Data model (ER diagram)
 - [ ] Patient registration API
 - [ ] Appointment scheduling logic
@@ -48,17 +48,20 @@ businesses, such as law firms and medical offices.
 
 ## Planned Stack
 
-| Layer            | Tool                            |
-| ---------------- | ------------------------------- |
-| API              | FastAPI (Python)                |
-| Database         | PostgreSQL, SQLAlchemy, Alembic |
-| WhatsApp gateway | WhatsApp Cloud API (Meta)       |
-| Conversation     | LLM with function calling       |
-| Notifications    | Email (dentist alerts)          |
-| CI/CD            | GitHub Actions                  |
+| Layer            | Tool                                      |
+| ---------------- | ----------------------------------------- |
+| API              | FastAPI (Python)                          |
+| Database         | PostgreSQL, SQLAlchemy, Alembic           |
+| WhatsApp gateway | WhatsApp Cloud API (Meta)                 |
+| Conversation     | LLM with function calling                 |
+| Notifications    | Clinic panel and WhatsApp (clinic alerts) |
+| CI/CD            | GitHub Actions                            |
 
 ## Documentation
 
+- [Vision](docs/vision.md)
+- [Use cases](docs/use-cases.md)
+- [Business rules](docs/business-rules.md)
 - [Architecture Decision Records](docs/adr/)
 - [Glossary](docs/glossary.md)
 
