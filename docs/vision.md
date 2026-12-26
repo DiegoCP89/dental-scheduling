@@ -17,8 +17,8 @@ dentist's working days and hours.
 - Patient: manages their own appointments.
 - Prospective Patient: first contact; books with name and phone, then completes registration through a secure link.
 
-- Dentist: sets availability and approves proof of payment for
-  urgent appointments.
+- Dentist: sets availability. The dentist or another authorized person at the
+  clinic verifies proof of payment for urgent appointments.
 - Practice Owner: registers the practice and configures its rules.
 - System Administrator: operates and maintains the system.
 - External systems: WhatsApp, LLM provider.
@@ -47,9 +47,3 @@ dentist's working days and hours.
   from the start.
 - Registration is progressive: a booking requires only name and phone;
   the remaining data is collected afterwards through a secure link.
-
-## Open questions
-
-- How is the dentist notified and how does the dentist approve
-  a payment proof?
-- Which extra verification, if any, is needed to cancel or reschedule?
