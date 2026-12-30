@@ -38,7 +38,7 @@ businesses, such as law firms and medical offices.
 - [x] Vision document
 - [ ] Use cases (UC-01 done)
 - [x] Business rules
-- [ ] Data model (ER diagram)
+- [x] Data model (ER diagram)
 - [ ] Patient registration API
 - [ ] Appointment scheduling logic
 - [ ] WhatsApp integration
@@ -62,6 +62,7 @@ businesses, such as law firms and medical offices.
 - [Vision](docs/vision.md)
 - [Use cases](docs/use-cases.md)
 - [Business rules](docs/business-rules.md)
+- [Data model](docs/data-model.md)
 - [Architecture Decision Records](docs/adr/)
 - [Glossary](docs/glossary.md)
 
