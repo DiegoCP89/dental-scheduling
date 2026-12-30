@@ -17,9 +17,18 @@ receptionist, a manager or someone from finance.
 
 ## Scheduling
 
-- **BR01:** A dentist cannot have two appointments that overlap in time.
-- **BR02:** The system offers only available slots within the dentist's
-  working days and hours.
+- **BR01:** A dentist cannot have two appointments that overlap in time at
+  the same clinic.
+- **BR02:** The system offers only available slots within the days and hours
+  that the clinic sets for each dentist.
+- **BR37:** If a new block overlaps booked appointments, the system lists them
+  and asks the clinic to confirm before saving it. After confirmation, it
+  sends each contact a message offering to reschedule or cancel. The
+  appointment stays booked until the contact chooses or the clinic acts. If
+  the contact does not reply within 24 hours, the system notifies the clinic.
+  Each clinic can change this time.
+- **BR40:** Each dentist has a fixed appointment duration, set by the clinic.
+  The default is 1 hour.
 
 ## Slot hold
 
@@ -40,12 +49,11 @@ receptionist, a manager or someone from finance.
 ## Cancellation and rescheduling
 
 - **BR10:** A contact can cancel or reschedule only their own appointments,
-  or those of a minor under their legal responsibility, identified by the
-  WhatsApp number used to book.
+  or those of a minor linked to them as a parent or legal guardian.
 - **BR11:** Before canceling or rescheduling, the system shows the
   appointment details and asks for confirmation.
-- **BR12:** The system records every cancellation and rescheduling with date
-  and time, and notifies the clinic.
+- **BR12:** The system records every cancellation and rescheduling with date,
+  time and who made it, and notifies the clinic.
 - **BR13:** The recommended minimum notice is 48 hours. Each clinic can change
   it or set no minimum.
 - **BR14:** The system never refuses a cancellation or rescheduling because of
@@ -53,6 +61,16 @@ receptionist, a manager or someone from finance.
   the notification to the clinic.
 - **BR15:** Canceling makes the slot available immediately. When rescheduling,
   the original slot is released only after the new one is confirmed.
+- **BR36:** When a contact cancels or reschedules an appointment booked by
+  another contact, the system also notifies the contact who booked it.
+
+## Reminders
+
+- **BR38:** 24 hours before an appointment, the system sends the contact a
+  reminder and asks them to confirm. If the contact says they will not come,
+  the system offers to reschedule or cancel. If there is no reply within
+  12 hours, the system notifies the clinic. Appointments booked less than
+  24 hours in advance get no reminder. Each clinic can change both times.
 
 ## Contacts and patients
 
@@ -129,6 +147,9 @@ receptionist, a manager or someone from finance.
 - **BR35:** Approving the request confirms the appointment, and the system
   notifies the patient. Rejecting it is final, cancels the appointment and
   makes the slot available.
+- **BR39:** The system deletes the payment proof image 30 days after the
+  approval or rejection. It keeps the amount, the date and who made the
+  decision. Each clinic can change this period.
 
 ## Clinic
 
