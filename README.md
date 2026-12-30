@@ -48,14 +48,15 @@ businesses, such as law firms and medical offices.
 
 ## Planned Stack
 
-| Layer            | Tool                                      |
-| ---------------- | ----------------------------------------- |
-| API              | FastAPI (Python)                          |
-| Database         | PostgreSQL, SQLAlchemy, Alembic           |
-| WhatsApp gateway | WhatsApp Cloud API (Meta)                 |
-| Conversation     | LLM with function calling                 |
-| Notifications    | Clinic panel and WhatsApp (clinic alerts) |
-| CI/CD            | GitHub Actions                            |
+| Layer            | Tool                                                    |
+| ---------------- | ------------------------------------------------------- |
+| Structure        | Modular monolith                                        |
+| API              | FastAPI (Python)                                        |
+| Database         | PostgreSQL with row-level security, SQLAlchemy, Alembic |
+| WhatsApp gateway | WhatsApp Cloud API (Meta)                               |
+| Conversation     | LLM with function calling                               |
+| Notifications    | Clinic panel and WhatsApp (clinic alerts)               |
+| CI/CD            | GitHub Actions                                          |
 
 ## Documentation
 
