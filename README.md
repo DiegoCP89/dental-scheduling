@@ -39,6 +39,7 @@ businesses, such as law firms and medical offices.
 - [ ] Use cases (UC-01 done)
 - [x] Business rules
 - [x] Data model (ER diagram)
+- [x] Testing strategy
 - [ ] Patient registration API
 - [ ] Appointment scheduling logic
 - [ ] WhatsApp integration
@@ -64,6 +65,7 @@ businesses, such as law firms and medical offices.
 - [Use cases](docs/use-cases.md)
 - [Business rules](docs/business-rules.md)
 - [Data model](docs/data-model.md)
+- [Testing strategy](docs/testing-strategy.md)
 - [Architecture Decision Records](docs/adr/)
 - [Glossary](docs/glossary.md)
 
